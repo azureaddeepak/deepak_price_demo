@@ -1,0 +1,7 @@
+{
+  "name": "PriceScout - AI Product Finder",
+  "description": "A Microsoft Teams-inspired chatbot that searches across Amazon, Flipkart, and other retailers to find the best product deals using Gemini Search Grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
